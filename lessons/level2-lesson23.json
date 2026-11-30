@@ -6,7 +6,7 @@
   "video_official": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-23/4287922.html",
   "audio_official": "https://voa-audio.voanews.eu/vle/2018/03/15/b53a7e2c-2dd1-4623-b4d0-92efba982191_hq.mp3?download=1",
   "audio_cache_key": "l2-23.mp3",
-  "audio_cache_allowed": true,
+  "audio_cache_allowed": false,
   "audio_offline": false,
   "credit": "VOA Learning English (learningenglish.voanews.com)",
   "grammar_focus": "Future Continuous",
@@ -181,5 +181,6 @@
       "Professor Bot",
       "Did you notice the future continuous in this lesson? Listen for will be + verb-ing and be going to be + verb-ing. Visit the official VOA lesson page for the complete video and audio."
     ]
-  ]
+  ],
+  "audio_note": "This lesson includes third-party song performances. To avoid caching third-party music without separate rights clearance, use the official VOA page for streaming; the MP3 is not included in the offline-cache batch."
 }
