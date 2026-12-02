@@ -55,5 +55,113 @@
       "Anna",
       "Somewhere in the world there is someone who looks just like you."
     ]
+  ],
+  "vocabulary_focus": [
+    {
+      "term": "look-alike",
+      "ipa": "/ˈlʊk.əˌlaɪk/",
+      "meaning": "长相相似的人",
+      "example": "People sometimes mistake them for look-alikes.",
+      "translation": "人们有时会把他们误认为长相相似的人。"
+    },
+    {
+      "term": "resemble",
+      "ipa": "/rɪˈzem.bəl/",
+      "meaning": "像；与……相似",
+      "example": "You resemble your mother.",
+      "translation": "你长得像你妈妈。"
+    },
+    {
+      "term": "identical",
+      "ipa": "/aɪˈden.tɪ.kəl/",
+      "meaning": "完全相同的",
+      "example": "The two documents look almost identical.",
+      "translation": "这两份文件看起来几乎完全相同。"
+    },
+    {
+      "term": "personality",
+      "ipa": "/ˌpɝː.səˈnæl.ə.t̬i/",
+      "meaning": "性格；个性",
+      "example": "They look alike, but they have different personalities.",
+      "translation": "他们长得相似，但性格不同。"
+    },
+    {
+      "term": "behavior",
+      "ipa": "/bɪˈheɪ.vjɚ/",
+      "meaning": "行为；举止",
+      "example": "His behavior was very polite.",
+      "translation": "他的举止非常礼貌。"
+    },
+    {
+      "term": "make fun of",
+      "ipa": "/meɪk ˈfʌn əv/",
+      "meaning": "取笑；嘲弄",
+      "example": "Are you making fun of me?",
+      "translation": "你是在取笑我吗？"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "pattern": "look like + 名词／代词",
+      "explanation": "描述外貌或外观上的相似。",
+      "example": "She looks like her sister.",
+      "translation": "她看起来像她姐姐。"
+    },
+    {
+      "pattern": "look alike",
+      "explanation": "主语通常是两个人或事物，表示彼此看起来相似。",
+      "example": "The twins look alike.",
+      "translation": "这对双胞胎长得很像。"
+    },
+    {
+      "pattern": "比较级：形容词-er / more + 形容词",
+      "explanation": "比较两个人或事物的特点。",
+      "example": "This phone is more expensive than that one.",
+      "translation": "这部手机比那部贵。"
+    }
+  ],
+  "practice_questions": [
+    {
+      "question": "“她长得像你”最自然的表达是：",
+      "options": [
+        "She looks like you.",
+        "She looks alike you.",
+        "She like looks you."
+      ],
+      "answerIndex": 0,
+      "explanation": "look like 后接名词或代词。"
+    },
+    {
+      "question": "选择正确句子：",
+      "options": [
+        "The two brothers look alike.",
+        "The two brothers look like.",
+        "The two brothers alike look."
+      ],
+      "answerIndex": 0,
+      "explanation": "look alike 不需要再接 like。"
+    },
+    {
+      "question": "比较级正确表达是：",
+      "options": [
+        "more tall",
+        "taller",
+        "most tall"
+      ],
+      "answerIndex": 1,
+      "explanation": "tall 的比较级是 taller。"
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "prompt": "Do you look like anyone in your family?",
+      "model_answer": "People say I look like my father.",
+      "translation": "别人说我长得像我父亲。"
+    },
+    {
+      "prompt": "Can two people look alike but have different personalities?",
+      "model_answer": "Yes. They may look alike, but their personalities can be very different.",
+      "translation": "可以。他们可能长得相似，但性格可能很不一样。"
+    }
   ]
 }
