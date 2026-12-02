@@ -51,5 +51,113 @@
       "Ms. Weaver",
       "Why don’t you join us? My treat."
     ]
+  ],
+  "vocabulary_focus": [
+    {
+      "term": "houseboat",
+      "ipa": "/ˈhaʊs.boʊt/",
+      "meaning": "居住船屋",
+      "example": "They live on a houseboat.",
+      "translation": "他们住在一艘居住船屋上。"
+    },
+    {
+      "term": "seasick",
+      "ipa": "/ˈsiː.sɪk/",
+      "meaning": "晕船的",
+      "example": "I get seasick when the water is rough.",
+      "translation": "水面颠簸时我会晕船。"
+    },
+    {
+      "term": "downsize",
+      "ipa": "/ˈdaʊn.saɪz/",
+      "meaning": "缩小规模；精简物品",
+      "example": "We need to downsize before we move.",
+      "translation": "搬家前我们需要精简物品。"
+    },
+    {
+      "term": "get rid of",
+      "ipa": "/ɡet ˈrɪd əv/",
+      "meaning": "处理掉；摆脱",
+      "example": "I need to get rid of these old boxes.",
+      "translation": "我需要处理掉这些旧箱子。"
+    },
+    {
+      "term": "join",
+      "ipa": "/dʒɔɪn/",
+      "meaning": "加入；参加",
+      "example": "Would you like to join us for dinner?",
+      "translation": "你愿意和我们一起吃晚饭吗？"
+    },
+    {
+      "term": "My treat.",
+      "ipa": "/maɪ triːt/",
+      "meaning": "我请客。",
+      "example": "Let's get lunch. My treat.",
+      "translation": "我们去吃午饭吧，我请客。"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "pattern": "Why don't you + 动词原形…?",
+      "explanation": "用于提出建议或发出邀请。",
+      "example": "Why don't you join us for dinner?",
+      "translation": "你为什么不和我们一起吃晚饭呢？"
+    },
+    {
+      "pattern": "How about + 名词／动名词…?",
+      "explanation": "用于提出建议，about 后接名词或动名词。",
+      "example": "How about going for a walk?",
+      "translation": "去散步怎么样？"
+    },
+    {
+      "pattern": "I'd love to, but…",
+      "explanation": "先礼貌表示愿意，再解释不能接受邀请的原因。",
+      "example": "I'd love to, but I already have plans.",
+      "translation": "我很想去，但我已经有安排了。"
+    }
+  ],
+  "practice_questions": [
+    {
+      "question": "Why don't you ___ us?",
+      "options": [
+        "join",
+        "joins",
+        "joining"
+      ],
+      "answerIndex": 0,
+      "explanation": "Why don't you 后接动词原形。"
+    },
+    {
+      "question": "How about ___ a movie?",
+      "options": [
+        "watch",
+        "to watch",
+        "watching"
+      ],
+      "answerIndex": 2,
+      "explanation": "How about 后接动名词。"
+    },
+    {
+      "question": "礼貌地拒绝邀请可以说：",
+      "options": [
+        "I'd love to, but I have plans.",
+        "No. Go away.",
+        "I don't like you."
+      ],
+      "answerIndex": 0,
+      "explanation": "先表示感谢或愿意，再委婉说明原因。"
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "prompt": "How would you invite a coworker to dinner?",
+      "model_answer": "Why don't you join us for dinner this Friday?",
+      "translation": "你为什么不在这个星期五和我们一起吃晚饭呢？"
+    },
+    {
+      "prompt": "How can you politely say you are busy?",
+      "model_answer": "I'd love to, but I'm afraid I'm busy tonight.",
+      "translation": "我很想去，但恐怕今晚没空。"
+    }
   ]
 }
