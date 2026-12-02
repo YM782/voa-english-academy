@@ -59,5 +59,113 @@
       "Anna",
       "If you smell smoke, call the fire department!"
     ]
+  ],
+  "vocabulary_focus": [
+    {
+      "term": "emergency exit",
+      "ipa": "/ɪˈmɝː.dʒən.si ˈeɡ.zɪt/",
+      "meaning": "紧急出口",
+      "example": "Please use the emergency exit.",
+      "translation": "请使用紧急出口。"
+    },
+    {
+      "term": "evacuation plan",
+      "ipa": "/ɪˌvæk.juˈeɪ.ʃən plæn/",
+      "meaning": "疏散计划",
+      "example": "Every office should have an evacuation plan.",
+      "translation": "每个办公室都应该有疏散计划。"
+    },
+    {
+      "term": "fire extinguisher",
+      "ipa": "/ˈfaɪr ɪkˌstɪŋ.ɡwɪ.ʃɚ/",
+      "meaning": "灭火器",
+      "example": "The fire extinguisher is near the door.",
+      "translation": "灭火器在门附近。"
+    },
+    {
+      "term": "fire department",
+      "ipa": "/ˈfaɪr dɪˌpɑːrt.mənt/",
+      "meaning": "消防部门",
+      "example": "Call the fire department if there is a fire.",
+      "translation": "发生火灾时请拨打消防部门电话。"
+    },
+    {
+      "term": "stay low",
+      "ipa": "/steɪ loʊ/",
+      "meaning": "保持低姿势",
+      "example": "If there is smoke, stay low while leaving.",
+      "translation": "如果有烟，撤离时要保持低姿势。"
+    },
+    {
+      "term": "get out of",
+      "ipa": "/ɡet aʊt əv/",
+      "meaning": "离开；从……出来",
+      "example": "Get out of the building and stay outside.",
+      "translation": "离开建筑物并待在外面。"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "pattern": "If + 一般现在时，主句 + will…",
+      "explanation": "描述真实、可能发生的条件和结果。",
+      "example": "If you see smoke, leave the building immediately.",
+      "translation": "如果你看到烟，立即离开建筑物。"
+    },
+    {
+      "pattern": "If I were you, I'd + 动词原形",
+      "explanation": "用于给建议，意思是“如果我是你，我会……”。",
+      "example": "If I were you, I'd follow the evacuation plan.",
+      "translation": "如果我是你，我会遵循疏散计划。"
+    },
+    {
+      "pattern": "What if + 句子…?",
+      "explanation": "询问某种情况发生时怎么办。",
+      "example": "What if the main exit is blocked?",
+      "translation": "如果主要出口被堵住怎么办？"
+    }
+  ],
+  "practice_questions": [
+    {
+      "question": "If you see smoke in a building, what should you do?",
+      "options": [
+        "Leave the building and follow the emergency plan.",
+        "Hide in an elevator.",
+        "Go back inside to get your bag."
+      ],
+      "answerIndex": 0,
+      "explanation": "火灾时应尽快撤离、遵循当地应急指引，不要返回危险建筑物。"
+    },
+    {
+      "question": "If I were you, I ___ the safety instructions.",
+      "options": [
+        "follow",
+        "will follow",
+        "would follow"
+      ],
+      "answerIndex": 2,
+      "explanation": "If I were you 是虚拟建议句，主句常用 would + 动词原形。"
+    },
+    {
+      "question": "“如果出口被堵住怎么办？”最自然的表达是：",
+      "options": [
+        "What if the exit is blocked?",
+        "What exit if blocked?",
+        "If what the exit?"
+      ],
+      "answerIndex": 0,
+      "explanation": "What if + 完整句子。"
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "prompt": "What should people do during a fire alarm?",
+      "model_answer": "They should leave calmly, use the stairs, and follow the evacuation plan.",
+      "translation": "他们应该冷静撤离、走楼梯并遵循疏散计划。"
+    },
+    {
+      "prompt": "Where is the nearest emergency exit in your building?",
+      "model_answer": "The nearest emergency exit is at the end of the hallway.",
+      "translation": "最近的紧急出口在走廊尽头。"
+    }
   ]
 }
