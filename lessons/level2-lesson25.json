@@ -55,5 +55,113 @@
       "ANNOUNCER",
       "She had been walking into that wall for about 15 minutes when she had a great idea."
     ]
+  ],
+  "vocabulary_focus": [
+    {
+      "term": "lightning",
+      "ipa": "/ˈlaɪt.nɪŋ/",
+      "meaning": "闪电",
+      "example": "The lightning lit up the sky.",
+      "translation": "闪电照亮了天空。"
+    },
+    {
+      "term": "strike",
+      "ipa": "/straɪk/",
+      "meaning": "击中；打击",
+      "example": "Lightning can strike a tree.",
+      "translation": "闪电可能击中树木。"
+    },
+    {
+      "term": "firewood",
+      "ipa": "/ˈfaɪr.wʊd/",
+      "meaning": "柴火",
+      "example": "We need some dry firewood.",
+      "translation": "我们需要一些干柴。"
+    },
+    {
+      "term": "superpower",
+      "ipa": "/ˈsuː.pɚˌpaʊ.ɚ/",
+      "meaning": "超能力；超级大国",
+      "example": "If I had a superpower, I would choose to fly.",
+      "translation": "如果我有超能力，我会选择飞行。"
+    },
+    {
+      "term": "for about 15 minutes",
+      "ipa": "/fɚ əˈbaʊt ˌfɪfˈtiːn ˈmɪn.ɪts/",
+      "meaning": "持续大约15分钟",
+      "example": "I've been waiting for about 15 minutes.",
+      "translation": "我已经等了大约15分钟。"
+    },
+    {
+      "term": "lose one's power",
+      "ipa": "/luːz wʌnz ˈpaʊ.ɚ/",
+      "meaning": "失去力量",
+      "example": "The character lost her power during the storm.",
+      "translation": "那个角色在暴风雨中失去了力量。"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "pattern": "过去完成进行时：had been + V-ing",
+      "explanation": "表示某个动作在过去另一个时间点之前已经持续了一段时间。常与 for、since 连用。",
+      "example": "She had been walking for about 15 minutes when she had an idea.",
+      "translation": "她已经走了大约15分钟，这时她想到了一个主意。"
+    },
+    {
+      "pattern": "I can't wait to + 动词原形",
+      "explanation": "表示迫不及待想做某事。",
+      "example": "I can't wait to see the new movie.",
+      "translation": "我迫不及待想看这部新电影。"
+    },
+    {
+      "pattern": "If I want to…, I'll need to…",
+      "explanation": "表达目标及实现目标所需的条件。",
+      "example": "If I want to improve my English, I'll need to practice every day.",
+      "translation": "如果我想提高英语，就需要每天练习。"
+    }
+  ],
+  "practice_questions": [
+    {
+      "question": "过去完成进行时的正确结构是什么？",
+      "options": [
+        "had been + 动词-ing",
+        "have been + 过去分词",
+        "had + 动词原形"
+      ],
+      "answerIndex": 0,
+      "explanation": "过去完成进行时使用 had been + V-ing。"
+    },
+    {
+      "question": "选择正确句子：",
+      "options": [
+        "She had been study for an hour.",
+        "She had been studying for an hour.",
+        "She has been studied for an hour."
+      ],
+      "answerIndex": 1,
+      "explanation": "had been 后接动词-ing。"
+    },
+    {
+      "question": "I can't wait ___ you.（我迫不及待想见你。）",
+      "options": [
+        "see",
+        "seeing",
+        "to see"
+      ],
+      "answerIndex": 2,
+      "explanation": "can't wait 后接 to + 动词原形。"
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "prompt": "What would you do if you had a superpower?",
+      "model_answer": "If I had a superpower, I'd like to help people.",
+      "translation": "如果我有超能力，我想帮助别人。"
+    },
+    {
+      "prompt": "What have you been learning recently?",
+      "model_answer": "I've been learning English and Japanese recently.",
+      "translation": "我最近一直在学习英语和日语。"
+    }
   ]
 }
