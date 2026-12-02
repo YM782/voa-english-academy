@@ -59,5 +59,113 @@
       "Kelly",
       "We're supposed to be counting birds, not ice cream trucks."
     ]
+  ],
+  "vocabulary_focus": [
+    {
+      "term": "be supposed to",
+      "ipa": "/bi səˈpoʊzd tuː/",
+      "meaning": "按规定应该；预期要",
+      "example": "Employees are supposed to wear their ID badges.",
+      "translation": "员工按规定应该佩戴工牌。"
+    },
+    {
+      "term": "have to",
+      "ipa": "/ˈhæv tuː/",
+      "meaning": "必须；不得不",
+      "example": "I have to finish this report today.",
+      "translation": "我今天必须完成这份报告。"
+    },
+    {
+      "term": "ought to",
+      "ipa": "/ˈɔːt tuː/",
+      "meaning": "应该；理应",
+      "example": "You ought to get some rest.",
+      "translation": "你应该休息一下。"
+    },
+    {
+      "term": "briefcase",
+      "ipa": "/ˈbriːf.keɪs/",
+      "meaning": "公文包",
+      "example": "He left his briefcase in the office.",
+      "translation": "他把公文包落在办公室了。"
+    },
+    {
+      "term": "in the way",
+      "ipa": "/ɪn ðə ˈweɪ/",
+      "meaning": "挡路；妨碍",
+      "example": "These boxes are in the way.",
+      "translation": "这些箱子挡路了。"
+    },
+    {
+      "term": "make sure",
+      "ipa": "/meɪk ʃʊr/",
+      "meaning": "确保；确认",
+      "example": "Make sure the door is locked.",
+      "translation": "确认一下门已经锁好。"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "pattern": "be supposed to + 动词原形",
+      "explanation": "表示规则、安排或普遍期待。",
+      "example": "You are supposed to arrive on time.",
+      "translation": "你应该准时到达。"
+    },
+    {
+      "pattern": "have to + 动词原形",
+      "explanation": "表示现实情况或外部规定带来的必要性。",
+      "example": "I have to wear a uniform at work.",
+      "translation": "我上班必须穿制服。"
+    },
+    {
+      "pattern": "ought to + 动词原形",
+      "explanation": "常用于建议或道义上的应该。",
+      "example": "You ought to talk to your manager.",
+      "translation": "你应该和经理谈谈。"
+    }
+  ],
+  "practice_questions": [
+    {
+      "question": "“你按规定应该带上身份证件”应选：",
+      "options": [
+        "You are supposed to bring your ID.",
+        "You supposed bring your ID.",
+        "You are suppose to bringing your ID."
+      ],
+      "answerIndex": 0,
+      "explanation": "be supposed to 后接动词原形。"
+    },
+    {
+      "question": "“我不得不今天加班”应选：",
+      "options": [
+        "I have to work late today.",
+        "I has to work late today.",
+        "I having to work late today."
+      ],
+      "answerIndex": 0,
+      "explanation": "主语 I 搭配 have to。"
+    },
+    {
+      "question": "哪一个更像建议？",
+      "options": [
+        "You ought to get some rest.",
+        "You are in the way.",
+        "You have a briefcase."
+      ],
+      "answerIndex": 0,
+      "explanation": "ought to 常用于建议。"
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "prompt": "What are you supposed to do at work?",
+      "model_answer": "I'm supposed to check my email and attend the morning meeting.",
+      "translation": "我上班应该查看邮件并参加早会。"
+    },
+    {
+      "prompt": "What do you have to do today?",
+      "model_answer": "I have to finish a report and prepare for tomorrow's meeting.",
+      "translation": "我今天必须完成报告并为明天的会议做准备。"
+    }
   ]
 }
