@@ -9,8 +9,8 @@ A personal offline-oriented study site for VOA Learning English:
 
 - Level 1 lessons 1–52: transcript JSON files imported.
 - Level 1 lessons 1–52: complete.
-- Level 2 lessons 1–30: course JSON files imported. Lessons 25–30 include original study summaries, key phrases, short transcript excerpts and links to the full official VOA pages.
-- Level 2 lessons 25–30: study records and official media links imported.
+- Level 2 lessons 1–30: course JSON files imported. Lessons 25–30 include original study summaries, expanded high-frequency phrase sets, grammar focus, short official transcript excerpts and links to the full official VOA pages.
+- Level 2 lessons 25–30: study records and official media links imported; all six records now include expanded practical expression sets. The short transcript excerpts are not represented as full transcripts.
 - Each imported lesson records its official VOA page and official MP3 URL where available. Lesson 8 currently has an official video page but no separate MP3 link exposed on the transcript page; the site links to the official video rather than inventing an audio URL. Lessons 23 and 45 include third-party song performances; song lyrics are omitted and their MP3s are excluded from the offline-cache batch pending separate rights clearance.
 - MP3 files are downloaded on demand into the browser's separate Cache Storage using the site's sequential cache control. They are not currently committed as MP3 binaries in this GitHub repository.
 - Offline playback has been user-tested successfully for Level 1 Lesson 4. Other lessons must be cached and tested individually or through the sequential batch action.
