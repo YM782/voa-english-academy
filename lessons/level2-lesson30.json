@@ -55,5 +55,113 @@
       "Anna",
       "There are so many things I haven't done yet."
     ]
+  ],
+  "vocabulary_focus": [
+    {
+      "term": "bucket list",
+      "ipa": "/ˈbʌk.ɪt ˌlɪst/",
+      "meaning": "人生愿望清单",
+      "example": "Learning Japanese is on my bucket list.",
+      "translation": "学习日语在人生愿望清单上。"
+    },
+    {
+      "term": "audition",
+      "ipa": "/ɔːˈdɪʃ.ən/",
+      "meaning": "试演；试镜",
+      "example": "She has an audition next week.",
+      "translation": "她下周有一场试镜。"
+    },
+    {
+      "term": "flash mob",
+      "ipa": "/ˈflæʃ ˌmɑːb/",
+      "meaning": "快闪活动",
+      "example": "They organized a flash mob in the station.",
+      "translation": "他们在车站组织了一场快闪活动。"
+    },
+    {
+      "term": "dream of",
+      "ipa": "/driːm əv/",
+      "meaning": "梦想；渴望",
+      "example": "I dream of working abroad.",
+      "translation": "我梦想在国外工作。"
+    },
+    {
+      "term": "would love to",
+      "ipa": "/wʊd lʌv tuː/",
+      "meaning": "很想；非常愿意",
+      "example": "I'd love to visit New York someday.",
+      "translation": "我很想有一天去纽约。"
+    },
+    {
+      "term": "at the top of my list",
+      "ipa": "/ət ðə tɑːp əv maɪ lɪst/",
+      "meaning": "在我的清单首位",
+      "example": "Traveling around Japan is at the top of my list.",
+      "translation": "环游日本排在我的愿望清单首位。"
+    }
+  ],
+  "grammar_examples": [
+    {
+      "pattern": "dream of + 名词／动名词",
+      "explanation": "表示梦想或渴望，of 是介词，后接名词或动名词。",
+      "example": "I dream of working in Japan.",
+      "translation": "我梦想在日本工作。"
+    },
+    {
+      "pattern": "would love to + 动词原形",
+      "explanation": "礼貌而热情地表达愿望。",
+      "example": "I'd love to learn how to cook Japanese food.",
+      "translation": "我很想学习如何做日本料理。"
+    },
+    {
+      "pattern": "used to + 动词原形",
+      "explanation": "表示过去经常做或过去存在、现在已改变的情况。",
+      "example": "I used to dream of becoming a pilot.",
+      "translation": "我以前梦想成为一名飞行员。"
+    }
+  ],
+  "practice_questions": [
+    {
+      "question": "dream of 后面应该接什么形式？",
+      "options": [
+        "名词或动名词",
+        "只接动词原形",
+        "只接过去式"
+      ],
+      "answerIndex": 0,
+      "explanation": "of 是介词，后接名词或动名词。"
+    },
+    {
+      "question": "I'd love to ___ Japan.",
+      "options": [
+        "visit",
+        "visiting",
+        "visited"
+      ],
+      "answerIndex": 0,
+      "explanation": "would love to 后接动词原形。"
+    },
+    {
+      "question": "“我以前梦想成为老师”应选：",
+      "options": [
+        "I used to dream of becoming a teacher.",
+        "I use to dreamed become a teacher.",
+        "I used dream to be teacher."
+      ],
+      "answerIndex": 0,
+      "explanation": "used to + 动词原形；dream of + 动名词。"
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "prompt": "What's at the top of your bucket list?",
+      "model_answer": "Working in an international technology company is at the top of my bucket list.",
+      "translation": "在国际科技公司工作排在我的人生愿望清单首位。"
+    },
+    {
+      "prompt": "What would you love to learn in the future?",
+      "model_answer": "I'd love to become better at speaking English and Japanese.",
+      "translation": "我很想在未来提高英语和日语口语能力。"
+    }
   ]
 }
