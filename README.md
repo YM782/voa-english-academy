@@ -36,4 +36,4 @@ Official course catalogues:
 This is an independent personal learning index and is not an official VOA website.
 
 - The six Level 2 lessons 25–30 now include 6 vocabulary items with American IPA and bilingual examples, 3 grammar examples, 3 original review questions, and 2 speaking prompts per lesson. These additions are original study aids, not full official transcripts.
-- The home page has a dedicated sequential button for caching only Level 2 lessons 25–30; it stops on the first failure. `audio_offline` remains false until the browser has actually cached and verified the audio.
+- The home page has a dedicated sequential button for caching only Level 2 lessons 25–30; it stops on the first failure. The repository `audio_offline` flag remains false because each browser cache is local to that device; use the on-page download result and then play the cached MP3 offline to verify it.
